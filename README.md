@@ -8,7 +8,7 @@ Welcome to my page ✌️
 **`FullStack Developer`**
 
 ### 👨‍💻 About Me:
-I'm 28 years old, based in São Paulo, Brazil
+I'm 29 years old, based in São Paulo, Brazil
 
 Currently working as a FullStack Developer with a focus on building robust and scalable web applications.
 
