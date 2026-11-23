@@ -1,338 +1,41 @@
-# 👨🏻‍💻 Julio Cesar
+# Hi, I'm Julio Cesar 👋
 
-Hello, I'm Julio Cesar de Jesus!  
-Welcome to my page ✌️
+**.NET Developer** based in Mogi das Cruzes, SP, Brazil.
 
----
+I build APIs, integrations and desktop systems with .NET. Today I'm one of the main developers of a self-service platform of kiosks and ATMs for card top-ups, running on **300+ devices** and handling **2,000+ transactions a day** with debit (TEF/SiTef), Pix and cash.
 
-**`FullStack Developer`**
+## What I work on
 
-### 👨‍💻 About Me:
-I'm 29 years old, based in São Paulo, Brazil
+- **APIs and integrations** with ASP.NET Core and Entity Framework Core, connecting devices, payment methods and business systems
+- **Desktop apps integrated with hardware** (Windows Forms): MIFARE smart card readers, bill validators and thermal printers
+- **Payments**: TEF/SiTef, Pix and cash
+- **Reliability**: RabbitMQ with durable queues and persistent messages, write-then-verify on card writes, and end-to-end tracing with a Correlation ID per operation
+- **Delivery**: CI/CD with GitHub Actions, Docker and GitHub Container Registry
 
-Currently working as a FullStack Developer with a focus on building robust and scalable web applications.
+## Tech stack
 
-I'm passionate about clean code, best practices, and learning new things every day.
+<p>
+  <img alt="C#" title="C#" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+  <img alt=".NET" title=".NET" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
+  <img alt="PostgreSQL" title="PostgreSQL" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+  <img alt="SQL Server" title="SQL Server" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
+  <img alt="RabbitMQ" title="RabbitMQ" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" />
+  <img alt="Docker" title="Docker" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+  <img alt="GitHub Actions" title="GitHub Actions" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />
+</p>
 
-### 🚀 What I'm doing:
-- Working on real-world applications and APIs  
-- Exploring new technologies and tools  
-- Improving my skills in software architecture and clean code
+C# · .NET · ASP.NET Core · Entity Framework Core · Windows Forms · Blazor · PostgreSQL · SQL Server · MongoDB · Redis · RabbitMQ · Docker · GitHub Actions
 
-### 💡 Fun facts:
-- I love solving problems with code  
-- I believe in the power of teamwork and continuous learning  
-- I'm always up for a challenge!
+## Projects on GitHub
 
+| Project | What it shows |
+| --- | --- |
+| [InventoryManagerSystem](https://github.com/dev-julioc/InventoryManagerSystem) | ASP.NET Core API + Blazor WebAssembly, Clean Architecture, JWT, PostgreSQL and Docker Compose |
+| [DesafioBackendPleno.Net](https://github.com/dev-julioc/DesafioBackendPleno.Net) | CQRS and event-driven API: PostgreSQL for writes, MongoDB for reads, Redis cache, RabbitMQ with MassTransit |
+| [ApiRest-CleanArchitecture](https://github.com/dev-julioc/ApiRest-CleanArchitecture) | .NET 8 API with Clean Architecture, ASP.NET Identity, JWT with refresh tokens and xUnit tests |
 
-### 🤖 Technologies:
-These are some of the techonologies and tools I use:
+The self-service platform I work on is proprietary, so its code isn't public. I write about how it was built on LinkedIn.
 
-. Front-End
+## Contact
 
-<img 
-    align="left" 
-    alt="Blazor" 
-    title="Blazor" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blazor/blazor-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Tailwind CSS" 
-    title="Tailwind CSS" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Bootstrap" 
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Next" 
-    title="Next" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Angular" 
-    title="Angular" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Javascript" 
-    title="Javascript" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Typescript" 
-    title="Typescript" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Html" 
-    title="Html" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-
-<br style="clear: both;" />
-<br  />
-
-
-.Back-End
-
-<img 
-    align="left" 
-    alt="DotNet" 
-    title="DotNet" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" 
-/>
-
-
-<img 
-    align="left" 
-    alt="NodeJs" 
-    title="NodeJs" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Docker" 
-    title="Docker" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Postgress" 
-    title="Postgress" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="SqlServer" 
-    title="SqlServer" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="MongoDb" 
-    title="MongoDb" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Prisma" 
-    title="Prisma" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="SqLite" 
-    title="SqLite" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original-wordmark.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
-/>
-
-<svg 
-    width="30" 
-    height="30" 
-    viewBox="0 0 456 456" 
-    fill="none" 
-    xmlns="http://www.w3.org/2000/svg">
-<rect 
-    width="456" 
-    height="456" 
-    fill="#512bd4"/>
-<path d="M215.318 287.25H148.204V168.75H215.318V185.123H167.658V217.302H212.319V233.594H167.658V270.798H215.318V287.252Z" fill="white"/>
-<path d="M260.141 287.25H240.85V168.75H307.801V185.123H260.141V222.084H304.721V238.376H260.141V287.252Z" fill="white"/>
-</svg>
-
-<br style="clear: both;" />
-<br  />
-
-.Tools and Plataforms
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rider/rider-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="CSharp" 
-    title="CSharp" 
-    width="30px" 
-    style="padding-rigth: 10px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ssh/ssh-original.svg" 
-/>
-
-<br style="clear: both;" />
-<br  />
-
-           
-### 📈 My Statistics
-
-
-<img 
-    alt="Github Stats" 
-    heith="200" 
-    style="padding-rigth: 10px" 
-    src="https://github-readme-stats.vercel.app/api?username=JulioCesar&show_icons=true&theme=tokyonight&include_all_commits=true" 
-/>
-                 
-
-<br style="clear: both;" />
-<br  />
-
-### Thanks for visiting! Feel free to check out my projects 👇
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-julio--de--jesus-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julio-de-jesus/)
