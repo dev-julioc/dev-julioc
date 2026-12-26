@@ -34,6 +34,7 @@ C# · Go · .NET · ASP.NET Core · Entity Framework Core · Windows Forms · Bl
 | [InventoryManagerSystem](https://github.com/dev-julioc/InventoryManagerSystem) | ASP.NET Core API + Blazor WebAssembly, Clean Architecture, JWT, PostgreSQL and Docker Compose |
 | [DesafioBackendPleno.Net](https://github.com/dev-julioc/DesafioBackendPleno.Net) | CQRS and event-driven API: PostgreSQL for writes, MongoDB for reads, Redis cache, RabbitMQ with MassTransit |
 | [ApiRest-CleanArchitecture](https://github.com/dev-julioc/ApiRest-CleanArchitecture) | .NET 8 API with Clean Architecture, ASP.NET Identity, JWT with refresh tokens and xUnit tests |
+| [golang-avancado](https://github.com/dev-julioc/golang-avancado) | Advanced Go course studies: concurrency patterns, synchronization, generics, context, profiling with pprof, and testing (mocks, fuzzing, benchmarks) |
 
 The self-service platform I worked on is proprietary, so its code isn't public. I write about how it was built on LinkedIn.
 
